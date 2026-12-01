@@ -6,7 +6,9 @@ An n8n workflow that automates wholesale lead capture and follow-up for a perfum
 
 This workflow collects B2B enquiries through an n8n form, standardizes the submitted data, assigns a lead priority, stores the lead, and sends notifications.
 
-## Workflow
+## Workflow screenshot
+
+![Orchid River n8n workflow overview](workflow-overview.png)
 
 ```text
 Wholesale Inquiry Form
